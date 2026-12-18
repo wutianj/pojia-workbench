@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# 随包工具链（体积过大，走 Releases 分发）
+seep-kit/
+**/seep-kit/
+
+# 构建与打包产物
+*.asar
+release/
+build/
+out/
+_pack*/
+*.zip
+*.7z
+
+# 备份与临时文件
+*.bak
+*.bak.*
+*.orig
+*.tmp
+*.log
+~$*
+Thumbs.db
+desktop.ini
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
